@@ -1,0 +1,16 @@
+name: dsdtw
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.12,<3.13
+  - numpy>=1.26.4
+  - scipy>=1.14.0
+  - numba>=0.61.0
+  - numba-cuda>=0.4.0
+  - cuda-toolkit=12.6
+  - matplotlib>=3.8.0
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch>=2.6.0
+      - fastdtw>=0.3.4

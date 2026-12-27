@@ -1,0 +1,12 @@
+__pycache__/
+*.pkl
+*.npy
+*.pyc
+*.egg-info
+**.lock
+.venv
+.venv/**
+SVC2004_Task2
+SVC2004_Task2/**
+OSV-using-APS-and-T-Mamba
+OSV-using-APS-and-T-Mamba/**
