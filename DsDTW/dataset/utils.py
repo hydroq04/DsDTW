@@ -4,7 +4,7 @@ import torch
 from scipy import signal
 from matplotlib import pyplot as plt
 
-import iisignature
+# import iisignature
 from fastdtw import fastdtw as dtw #https://github.com/slaypni/fastdtw/issues
 
 def diff(x):

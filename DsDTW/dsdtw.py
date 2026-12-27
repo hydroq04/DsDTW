@@ -7,7 +7,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 import torch.nn.utils as nutils
 import torch.optim as optim
-import torchvision.utils as vutils
+# import torchvision.utils as vutils
 from torch.autograd import Variable
 from soft_dtw_cuda import SoftDTW
 from dtw_cuda import DTW

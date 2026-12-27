@@ -1,0 +1,33 @@
+[project]
+name = "synsig2vec"
+version = "0.1.0"
+description = "SynSig2Vec: Forgery-free learning of dynamic signature representations by Sigma Lognormal-based synthesis and 1D CNN"
+readme = "README.md"
+# Tested upstream with Python 3.7 and PyTorch 1.6.
+# SciPy is capped below 1.12 because sigma_lognormal uses `from scipy import convolve`.
+requires-python = ">=3.7,<3.13"
+dependencies = [
+    "torch>=1.6.0",
+    "torchvision>=0.7.0",
+    # "numpy>=1.19.0,<2.0.0",
+    # "scipy>=1.5.0,<1.12.0",
+    "numpy>=1.19.0",
+    "scipy>=1.5.0",
+    "matplotlib>=3.3.0",
+    "sympy>=1.6.0",
+    "slbox",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+slbox = { path = "sigma_lognormal", editable = true }
+torch = [
+    { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
