@@ -4,7 +4,7 @@ import numpy
 import math
 import pickle
 import matplotlib.pyplot as plt
-from scipy import signal, convolve
+# from scipy import signal, convolve
 from scipy.interpolate import CubicSpline
 
 from slbox import functions, optimization
@@ -62,8 +62,11 @@ def show(path1, path2):
     plt.plot(path2[:,0], path2[:,1]+0.8, c="r", marker="*")
     plt.show()
 
-users = pickle.load(open('../Data/MCYT_dev.pkl', 'rb'))
-saveDirPrefix = "./params/mcyt_dev_full/"
+users = pickle.load(open('../SVC2004_Task2/SVC2004_Task2.pkl', 'rb'))
+saveDirPrefix = "./params/SVC2004_Task2/"
+
+# users = pickle.load(open('../Data/MCYT_dev.pkl', 'rb'))
+# saveDirPrefix = "./params/mcyt_dev_full/"
 
 # users = pickle.load(open('../Data/BSID_dev.pkl', 'rb'))
 # saveDirPrefix = "./params/bsid_dev_full/"

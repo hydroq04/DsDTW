@@ -5,7 +5,7 @@ description = "DsDTW: Local Representation Learning With Deep soft-DTW for Dynam
 readme = "ReadMe.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "numpy>=1.26.4",
+    "numpy>=1.26.4,<2.5.0",
     "scipy>=1.14.0",
     "torch>=2.6.0",
     "numba>=0.61.0",

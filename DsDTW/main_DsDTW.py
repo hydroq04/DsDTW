@@ -45,7 +45,7 @@ cudnn.enabled = True
 cudnn.benchmark = False
 cudnn.deterministic = True
 
-sigDict = pickle.load(open("../Data/MCYT_dev.pkl", "rb"), encoding='iso-8859-1')
+sigDict = pickle.load(open("SVC2004_Task2/SVC2004_Task2.pkl", "rb"), encoding='iso-8859-1')
 dset = dataset.dataset(
                     sigDict=sigDict,
                     taskSize=n_task, 
@@ -54,12 +54,21 @@ dset = dataset.dataset(
                     finger_scene=False
                 )
 del sigDict
-sigDict = pickle.load(open("../Data/BSID_dev.pkl", "rb"), encoding='iso-8859-1')
-dset.addDatabase(sigDict, finger_scene=False)
-del sigDict
-sigDict = pickle.load(open("../Data/EBio1_dev.pkl", "rb"), encoding='iso-8859-1')
-dset.addDatabase(sigDict, finger_scene=False)
-del sigDict
+# sigDict = pickle.load(open("../Data/MCYT_dev.pkl", "rb"), encoding='iso-8859-1')
+# dset = dataset.dataset(
+#                     sigDict=sigDict,
+#                     taskSize=n_task, 
+#                     taskNumGen=n_shot_g, 
+#                     taskNumNeg=n_shot_f,
+#                     finger_scene=False
+#                 )
+# del sigDict
+# sigDict = pickle.load(open("../Data/BSID_dev.pkl", "rb"), encoding='iso-8859-1')
+# dset.addDatabase(sigDict, finger_scene=False)
+# del sigDict
+# sigDict = pickle.load(open("../Data/EBio1_dev.pkl", "rb"), encoding='iso-8859-1')
+# dset.addDatabase(sigDict, finger_scene=False)
+# del sigDict
 # sigDict = pickle.load(open("../Unsupervised_sigVer/Data/EBio2_dev.pkl", "rb"), encoding='iso-8859-1')
 # dset.addDatabase(sigDict, finger_scene=False)
 # del sigDict

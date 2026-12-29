@@ -64,7 +64,8 @@ def runDistPoint(D, sigma, point=1):
     return a
 
 def runDist(t, D, t0, mu, sigma):
-    t = t - t0; t[t<=0] = 0 #Assume numpy array
+    # t = t - t0; t[t<=0] = 0 #Assume numpy array
+    t = t - t0; t[t<=0] = 1e-300 # Avoid log(0)
     dist = D / 2. * (1 + erf((numpy.log(t) - mu) / sigma * 0.707107))
     return dist
 

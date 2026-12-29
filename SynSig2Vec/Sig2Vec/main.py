@@ -49,34 +49,47 @@ cudnn.enabled = True
 cudnn.benchmark = False
 cudnn.deterministic = True
 
-sigDict = pickle.load(open("../data/MCYT_dev.pkl", "rb")) #, encoding='iso-8859-1'
+sigDict = pickle.load(open("../SVC2004_Task2/SVC2004_Task2.pkl", "rb")) #, encoding='iso-8859-1'
 dset = dataset.dataset(
                 sigDict=sigDict,
-                slnPath="../sigma_lognormal/params/mcyt_dev_full",
+                slnPath="../sigma_lognormal/params/SVC2004_Task2",
                 slnLevel=0.4,
                 taskSize=n_task, 
                 taskNumGen=n_shot_g, 
                 taskNumNeg=n_shot_f,
                 numSynthesis=10,
-                prefix="MCYT",
+                prefix="SVC2004_Task2",
             )
 del sigDict
 
-sigDict = pickle.load(open("../data/BSID_dev.pkl", "rb")) #, encoding='iso-8859-1'
-dset.addDatabase(
-                sigDict=sigDict, 
-                slnPath="../sigma_lognormal/params/bsid_dev_full",
-                prefix="BSID"
-            )
-del sigDict
+# sigDict = pickle.load(open("../data/MCYT_dev.pkl", "rb")) #, encoding='iso-8859-1'
+# dset = dataset.dataset(
+#                 sigDict=sigDict,
+#                 slnPath="../sigma_lognormal/params/mcyt_dev_full",
+#                 slnLevel=0.4,
+#                 taskSize=n_task, 
+#                 taskNumGen=n_shot_g, 
+#                 taskNumNeg=n_shot_f,
+#                 numSynthesis=10,
+#                 prefix="MCYT",
+#             )
+# del sigDict
 
-sigDict = pickle.load(open("../data/EBio1_dev.pkl", "rb")) #, encoding='iso-8859-1'
-dset.addDatabase(
-                sigDict=sigDict, 
-                slnPath="../sigma_lognormal/params/ebio1_dev_full",
-                prefix="EBio1"
-            )
-del sigDict
+# sigDict = pickle.load(open("../data/BSID_dev.pkl", "rb")) #, encoding='iso-8859-1'
+# dset.addDatabase(
+#                 sigDict=sigDict, 
+#                 slnPath="../sigma_lognormal/params/bsid_dev_full",
+#                 prefix="BSID"
+#             )
+# del sigDict
+
+# sigDict = pickle.load(open("../data/EBio1_dev.pkl", "rb")) #, encoding='iso-8859-1'
+# dset.addDatabase(
+#                 sigDict=sigDict, 
+#                 slnPath="../sigma_lognormal/params/ebio1_dev_full",
+#                 prefix="EBio1"
+#             )
+# del sigDict
 
 dset.computeStats() 
 
