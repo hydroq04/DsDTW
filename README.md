@@ -2,7 +2,7 @@
 
 ## Mô tả đồ án
 
-Đồ án của nhóm thực hiện chủ đề xác thực chữ ký theo dữ liệu chuỗi thời gian (Online Signature Verification). Nhóm lựa chọn phương pháp DsDTW [] làm phương pháp tiên tiến để thực nghiệm, và dùng phương pháp SynSig2Vec [] làm baseline so sánh.
+Đồ án của nhóm thực hiện chủ đề xác thực chữ ký theo dữ liệu chuỗi thời gian (Online Signature Verification). Nhóm lựa chọn phương pháp DsDTW [[1]](dsdtw) làm phương pháp tiên tiến để thực nghiệm, và dùng phương pháp SynSig2Vec [] làm baseline so sánh.
 
 Cấu trúc thư mục hiện tại:
 
@@ -73,8 +73,8 @@ uv sync
 
 Các tập dữ liệu nhóm sử dụng gồm:
 
-- **SVC2004 Task 2:** https://cse.hkust.edu.hk/svc2004/download.html, sau khi giải nén thì lưu tại `/path/to/data/raw/SVC2004_Task2/Task2/`.
-- **MOBISIG:** https://www.ms.sapientia.ro/~manyi/mobisig.html, sau khi giải nén thì lưu tại `/path/to/data/raw/MOBISIG/`.
+- **SVC2004 Task 2 [3](svc2004):** https://cse.hkust.edu.hk/svc2004/download.html, sau khi giải nén thì lưu tại `/path/to/data/raw/SVC2004_Task2/Task2/`.
+- **MOBISIG [4](mobisig):** https://www.ms.sapientia.ro/~manyi/mobisig.html, sau khi giải nén thì lưu tại `/path/to/data/raw/MOBISIG/`.
 
 Sau khi giải nén toàn bộ dữ liệu, thực hiện các lệnh chạy bước tiền xử lý:
 
@@ -135,3 +135,13 @@ python verify_finger_all.py --train-shot-g 1 --epoch End
 | Tổng hợp các độ đo | Quang | 10/01/2027 | 0% |
 | Trực quan hóa các mẫu sai | Hùng, Quyên | 10/01/2027 | 0% |
 | Viết README và chạy lại mã nguồn | Trung, Quang | 11/01/2027 | 70% |
+
+## Trích dẫn
+
+[dsdtw]: [1] DsDTW: Local Representation Learning With Deep soft-DTW for Dynamic Signature Verification. URL: https://ieeexplore.ieee.org/document/9787558
+
+[synsig2vec]: [2] SynSig2Vec: Learning Representations from Synthetic Dynamic Signatures for Real-World Verification. URL: https://ojs.aaai.org/index.php/AAAI/article/view/5416
+
+[svc2004]: [3] SVC2004: First International Signature Verification Competition. URL: https://cse.hkust.edu.hk/svc2004/icba2004paper.pdf
+
+[mobisig]: [4] Finger or Stylus: Their Impact on the Performance of Online Signature Verification Systems. URL: https://www.researchgate.net/publication/322015540_Finger_or_Stylus_Their_Impact_on_the_Performance_of_On-line_Signature_Verification_Systems
